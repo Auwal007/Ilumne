@@ -166,7 +166,7 @@ export default function ContactPage() {
             <div className="pt-12 border-t border-gray-200">
               <h4 className="font-display text-xl font-semibold text-brand-gold mb-4">Email & Phone</h4>
               <p className="text-gray-600 mb-2"><a href="mailto:lightpeacelimited@gmail.com" className="hover:text-brand-black transition-colors">lightpeacelimited@gmail.com</a></p>
-              <p className="text-gray-600"><a href="tel:+2348130024904" className="hover:text-brand-black transition-colors">+234 813 002 4904</a></p>
+              <p className="text-gray-600"><a href="tel:+2349039963415" className="hover:text-brand-black transition-colors">+234 903 996 3415</a></p>
             </div>
           </div>
         </div>

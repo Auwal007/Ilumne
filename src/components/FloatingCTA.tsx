@@ -8,7 +8,7 @@ export default function FloatingCTA() {
   const [showTeaser, setShowTeaser] = useState(false)
 
   // Support reading the phone number from environment variables, fallback to original number
-  const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE || "2348130024904"
+  const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_PHONE || "2349039963415"
   const message = "Hello, I would like to speak with the ILLUME Couture Concierge."
 
   useEffect(() => {
